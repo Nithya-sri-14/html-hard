@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="700" viewBox="0 0 1120 700">
+  <style>
+    .bg { fill: #f4f7fb; }
+    .window { fill: #ffffff; stroke: #cbd6e2; stroke-width: 2; }
+    .bar { fill: #e8eef7; }
+    .dot1 { fill: #df5b57; } .dot2 { fill: #e2b84e; } .dot3 { fill: #56b978; }
+    .label { fill: #4d5f77; font: 600 20px Arial, sans-serif; }
+    .title { fill: #152033; font: 700 36px Arial, sans-serif; }
+    .topic { fill: #0f766e; font: 700 22px Arial, sans-serif; }
+    .body { fill: #253246; font: 24px Arial, sans-serif; }
+    .panel { fill: #f8fafc; stroke: #d8e1ec; stroke-width: 2; }
+    .foot { fill: #53677f; font: 600 19px Arial, sans-serif; }
+  </style>
+  <rect class="bg" width="1120" height="700"/>
+  <rect class="window" x="36" y="34" width="1048" height="632" rx="18"/>
+  <rect class="bar" x="36" y="34" width="1048" height="76" rx="18"/>
+  <circle class="dot1" cx="78" cy="72" r="10"/><circle class="dot2" cx="112" cy="72" r="10"/><circle class="dot3" cx="146" cy="72" r="10"/>
+  <text x="86" y="150" class="label">Sample Output - Hard HTML Problem 080</text>
+  <text x="86" y="195" class="title">Broken Link Repair Challenge</text>
+  <rect class="panel" x="74" y="222" width="972" height="330" rx="10"/>
+  <text x="86" y="226" class="body">Broken Link Repair Challenge</text><text x="86" y="260" class="body">Primary navigation</text><text x="86" y="294" class="body">Descriptive links</text><text x="86" y="328" class="body">Current page / action link</text><text x="86" y="362" class="body">Footer or resource links</text>
+  <text x="86" y="596" class="topic">Links</text>
+  <text x="86" y="628" class="foot">Expected browser-rendered result for the submitted HTML.</text>
+</svg>
